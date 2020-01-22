@@ -1,6 +1,6 @@
 ### Navigation
 
-[HOME](home.md)
+[HOME](Home)
 
 <hr />
 
