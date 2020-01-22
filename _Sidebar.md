@@ -6,7 +6,7 @@
 
 [Climber](Climber)
 
-[Control Panel](Control Panel)
+[Control Panel](Control-Panel)
 
 [Drivetrain](Drivetrain)
 
